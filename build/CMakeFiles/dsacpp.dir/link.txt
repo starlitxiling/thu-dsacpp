@@ -1,1 +1,1 @@
-/opt/gcc-12/bin/g++ CMakeFiles/dsacpp.dir/src/AVL.cc.o -o dsacpp 
+/usr/bin/g++  -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.1.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/dsacpp.dir/src/AVL.cc.o -o dsacpp
